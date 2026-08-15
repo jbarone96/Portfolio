@@ -8,7 +8,7 @@ function Capabilities() {
   return (
     <section
       id="capabilities"
-      className="border-t border-neutral-900 py-14 md:py-24"
+      className="border-t border-neutral-900 py-8 md:py-16 lg:py-24"
     >
       <PageContainer>
         <SectionHeading
@@ -17,7 +17,7 @@ function Capabilities() {
           description="I work across product interfaces, application logic, data, and delivery — with a strong frontend foundation and growing backend depth."
         />
 
-        <div className="mt-10 grid gap-10 md:mt-20 lg:grid-cols-3 lg:gap-8">
+        <div className="mt-8 grid gap-8 md:mt-14 lg:mt-20 lg:grid-cols-3">
           {skillGroups.map((group) => (
             <article
               key={group.title}
@@ -31,7 +31,7 @@ function Capabilities() {
                 {group.description}
               </p>
 
-              <div className="mt-6 flex flex-wrap gap-2 md:mt-8">
+              <div className="mt-5 flex flex-wrap gap-2 md:mt-7 lg:mt-8">
                 {group.skills.map((skill) => (
                   <TechBadge key={skill}>
                     {skill}

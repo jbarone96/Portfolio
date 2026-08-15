@@ -6,21 +6,21 @@ import Button from "../ui/Button";
 
 function Hero() {
   return (
-    <section className="relative flex min-h-[calc(100vh-5rem)] items-center overflow-hidden">
-      <PageContainer className="py-20 md:py-28">
+    <section className="relative overflow-hidden lg:flex lg:min-h-[calc(100vh-5rem)] lg:items-center">
+      <PageContainer className="py-14 sm:py-16 lg:py-28">
         <div className="max-w-6xl">
           <motion.div
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="mb-8 flex items-center gap-2.5"
+            className="mb-6 flex items-center gap-2.5 lg:mb-8"
           >
-            <span className="relative flex h-2 w-2">
+            <span className="relative flex h-2 w-2 shrink-0">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-50" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
             </span>
 
-            <span className="text-xs font-medium uppercase tracking-[0.18em] text-neutral-500">
+            <span className="text-[0.68rem] font-medium uppercase tracking-[0.16em] text-neutral-500 sm:text-xs sm:tracking-[0.18em]">
               Available for new opportunities
             </span>
           </motion.div>
@@ -33,7 +33,7 @@ function Hero() {
               delay: 0.1,
               ease: [0.16, 1, 0.3, 1],
             }}
-            className="max-w-5xl text-5xl font-semibold leading-[0.95] tracking-[-0.045em] text-neutral-100 sm:text-6xl md:text-7xl lg:text-[4.75rem] xl:text-[5.25rem]"
+            className="max-w-5xl text-[2.75rem] font-semibold leading-[0.98] tracking-[-0.045em] text-neutral-100 sm:text-5xl md:text-6xl lg:text-[4.75rem] xl:text-[5.25rem]"
           >
             I build products
             <span className="block text-neutral-400">
@@ -49,7 +49,7 @@ function Hero() {
               delay: 0.2,
               ease: [0.16, 1, 0.3, 1],
             }}
-            className="mt-8 max-w-2xl text-base leading-relaxed text-neutral-400 md:mt-10 md:text-lg"
+            className="mt-6 max-w-2xl text-base leading-relaxed text-neutral-400 lg:mt-10 lg:text-lg"
           >
             Full-stack engineer focused on building polished, performant
             applications across the stack — from product interfaces and
@@ -64,7 +64,7 @@ function Hero() {
               delay: 0.3,
               ease: [0.16, 1, 0.3, 1],
             }}
-            className="mt-10 flex flex-wrap items-center gap-3"
+            className="mt-7 flex flex-wrap items-center gap-3 lg:mt-10"
           >
             <Button href="#work">
               View Selected Work

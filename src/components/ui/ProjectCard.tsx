@@ -24,23 +24,23 @@ function ProjectCard({
 
   return (
     <motion.article
-      initial={{ opacity: 0, y: 30 }}
+      initial={{ opacity: 0, y: 24 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{
         once: true,
-        amount: 0.15,
+        amount: 0.1,
       }}
       transition={{
-        duration: 0.65,
-        delay: index * 0.08,
+        duration: 0.6,
+        delay: index * 0.06,
         ease: [0.16, 1, 0.3, 1],
       }}
-      className="grid gap-10 border-t border-neutral-900 py-16 md:grid-cols-[0.8fr_1.2fr] md:gap-14 md:py-20 lg:gap-20"
+      className="grid gap-6 border-t border-neutral-900 py-8 md:gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 lg:py-20"
     >
       {/* Project information */}
       <div className="flex flex-col">
         <div>
-          <div className="flex items-center gap-4 text-xs uppercase tracking-[0.18em] text-neutral-600">
+          <div className="flex items-center gap-3 text-[0.68rem] uppercase tracking-[0.16em] text-neutral-600 sm:text-xs sm:tracking-[0.18em]">
             <span className="tabular-nums">
               {String(index + 1).padStart(2, "0")}
             </span>
@@ -48,15 +48,15 @@ function ProjectCard({
             <span>{project.category}</span>
           </div>
 
-          <h3 className="mt-6 text-3xl font-semibold tracking-tight text-neutral-100 md:text-4xl">
+          <h3 className="mt-4 text-3xl font-semibold tracking-tight text-neutral-100 lg:mt-6 lg:text-4xl">
             {project.title}
           </h3>
 
-          <p className="mt-5 max-w-md text-base leading-relaxed text-neutral-400">
+          <p className="mt-3 max-w-md text-base leading-relaxed text-neutral-400 lg:mt-5">
             {project.shortDescription}
           </p>
 
-          <div className="mt-7 flex flex-wrap gap-2">
+          <div className="mt-4 flex flex-wrap gap-2 lg:mt-7">
             {project.technologies.map((technology) => (
               <TechBadge key={technology}>
                 {technology}
@@ -65,7 +65,7 @@ function ProjectCard({
           </div>
         </div>
 
-        <div className="mt-10 md:mt-auto md:pt-12">
+        <div className="mt-5 lg:mt-auto lg:pt-12">
           <Link
             to={`/projects/${project.slug}`}
             className="inline-flex items-center gap-2 text-sm text-neutral-300 transition-colors hover:text-neutral-100"
@@ -86,10 +86,9 @@ function ProjectCard({
         aria-label={`View ${project.title} case study`}
         className="group block"
       >
-        <div className="relative aspect-video w-full overflow-hidden rounded-2xl border border-neutral-900 bg-neutral-900">
+        <div className="relative aspect-video w-full overflow-hidden rounded-xl border border-neutral-900 bg-neutral-900 lg:rounded-2xl">
           {primaryMedia.type === "video" ? (
             <>
-              {/* Blurred fill behind contained video */}
               {shouldContain && (
                 <video
                   src={primaryMedia.src}
@@ -102,7 +101,6 @@ function ProjectCard({
                 />
               )}
 
-              {/* Actual video */}
               <video
                 src={primaryMedia.src}
                 poster={primaryMedia.poster}
@@ -120,7 +118,6 @@ function ProjectCard({
             </>
           ) : (
             <>
-              {/* Blurred fill behind contained image */}
               {shouldContain && (
                 <img
                   src={primaryMedia.src}
@@ -130,7 +127,6 @@ function ProjectCard({
                 />
               )}
 
-              {/* Actual image */}
               <img
                 src={primaryMedia.src}
                 alt={primaryMedia.alt}

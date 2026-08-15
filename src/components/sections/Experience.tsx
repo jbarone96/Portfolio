@@ -8,7 +8,7 @@ function Experience() {
   return (
     <section
       id="experience"
-      className="border-t border-neutral-900 py-14 md:py-24"
+      className="border-t border-neutral-900 py-8 md:py-16 lg:py-24"
     >
       <PageContainer>
         <SectionHeading
@@ -17,11 +17,11 @@ function Experience() {
           description="Building and shipping customer-facing digital experiences where performance, reliability, usability, and business outcomes all matter."
         />
 
-        <div className="mt-10 md:mt-20">
+        <div className="mt-8 md:mt-14 lg:mt-20">
           {experience.map((item, index) => (
             <article
               key={`${item.company}-${item.role}`}
-              className="grid gap-6 border-t border-neutral-800 py-10 md:gap-8 md:py-14 lg:grid-cols-[0.35fr_0.65fr]"
+              className="grid gap-6 border-t border-neutral-800 py-8 md:gap-8 md:py-12 lg:grid-cols-[0.35fr_0.65fr] lg:py-14"
             >
               {/* Left column */}
               <div>
@@ -46,19 +46,19 @@ function Experience() {
 
               {/* Right column */}
               <div>
-                <p className="max-w-3xl text-base leading-relaxed text-neutral-300 md:text-xl">
+                <p className="max-w-3xl text-base leading-relaxed text-neutral-300 md:text-lg lg:text-xl">
                   {item.description}
                 </p>
 
                 {item.highlights.length > 0 && (
-                  <div className="mt-7 grid gap-5 sm:grid-cols-2 md:mt-10 md:gap-8">
+                  <div className="mt-6 grid gap-5 sm:grid-cols-2 md:mt-8 md:gap-8 lg:mt-10">
                     {item.highlights.map((highlight) => (
                       <div
                         key={`${highlight.value}-${highlight.text}`}
                         className="border-t border-neutral-900 pt-4 md:pt-5"
                       >
                         {highlight.value && (
-                          <p className="text-2xl font-semibold tracking-tight text-neutral-100 md:text-4xl">
+                          <p className="text-2xl font-semibold tracking-tight text-neutral-100 md:text-3xl lg:text-4xl">
                             {highlight.value}
                           </p>
                         )}
@@ -73,7 +73,7 @@ function Experience() {
 
                 {item.technologies &&
                   item.technologies.length > 0 && (
-                    <div className="mt-7 flex flex-wrap gap-2 md:mt-10">
+                    <div className="mt-6 flex flex-wrap gap-2 md:mt-8 lg:mt-10">
                       {item.technologies.map((technology) => (
                         <TechBadge key={technology}>
                           {technology}

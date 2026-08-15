@@ -5,7 +5,7 @@ function About() {
   return (
     <section
       id="about"
-      className="border-t border-neutral-900 py-14 md:py-24"
+      className="border-t border-neutral-900 py-8 md:py-16 lg:py-24"
     >
       <PageContainer>
         <SectionHeading
@@ -13,7 +13,7 @@ function About() {
           title="Product-minded engineering."
         />
 
-        <div className="mt-10 grid gap-7 md:mt-20 lg:grid-cols-[0.35fr_0.65fr] lg:gap-20">
+        <div className="mt-8 grid gap-7 md:mt-14 lg:mt-20 lg:grid-cols-[0.35fr_0.65fr] lg:gap-20">
           <div>
             <p className="text-xs uppercase tracking-[0.18em] text-neutral-500 md:text-sm">
               Design → Frontend → Full Stack
@@ -27,7 +27,7 @@ function About() {
               and business outcomes all mattered.
             </p>
 
-            <p className="mt-6 text-base leading-relaxed text-neutral-400 md:mt-8 md:text-lg">
+            <p className="mt-5 text-base leading-relaxed text-neutral-400 md:mt-7 md:text-lg">
               That foundation naturally expanded into full-stack engineering.
               Today, I enjoy owning products end-to-end — shaping the interface,
               designing application logic, working with APIs and data, and

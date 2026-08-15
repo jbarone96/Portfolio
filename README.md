@@ -1,75 +1,87 @@
-# React + TypeScript + Vite
+# Jordan Barone — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal engineering portfolio showcasing selected full-stack, frontend, and product development work.
 
-Currently, two official plugins are available:
+The site focuses on production experience, technical capabilities, and case studies for applications I've designed, built, and shipped.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Live Site
 
-## React Compiler
+[jordanbarone.dev](https://www.jordanbarone.dev)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Featured Work
 
-## Expanding the ESLint configuration
+### Flowboard
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+A multi-tenant issue tracking platform built around real-time collaboration and workspace-level data isolation.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+**Stack:** React, TypeScript, Node.js, Express, PostgreSQL, Socket.io
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Key engineering areas:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- Multi-tenant workspace architecture
+- Workspace-scoped data isolation
+- Real-time synchronization with Socket.io
+- Collaborative issue management
+- Role-based workspace workflows
 
-```
+### SlotSync
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+A scheduling and payments platform designed around reliable booking workflows and concurrency-safe reservation handling.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+**Stack:** React, TypeScript, Node.js, Express, PostgreSQL, Prisma, Stripe
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Key engineering areas:
 
-```
+- Database-level protection against double bookings
+- Availability and scheduling workflows
+- Stripe payment integration
+- Persistent booking state
+- Host booking management
+
+### Lunaro
+
+A native iOS lunar tracking application built and shipped through the App Store release process.
+
+**Stack:** Swift, SwiftUI, Astronomy API
+
+Lunaro surfaces lunar information including:
+
+- Current moon phase
+- Illumination
+- Moonrise and moonset times
+- Lunar distance
+- Lunar cycle information
+
+The project was built as an end-to-end exercise in taking a native mobile application from concept through implementation, testing, release preparation, and App Store publication.
+
+## Portfolio Stack
+
+The portfolio itself is built with:
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Motion
+- React Router
+- Lucide
+
+## Project Structure
+
+```text
+src/
+├── components/
+│   ├── layout/
+│   ├── sections/
+│   └── ui/
+├── data/
+├── hooks/
+├── pages/
+├── types/
+└── utils/
+
+public/
+├── images/
+│   └── projects/
+├── favicon.svg
+└── resume.pdf
