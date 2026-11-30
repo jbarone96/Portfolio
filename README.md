@@ -38,21 +38,20 @@ Key engineering areas:
 - Persistent booking state
 - Host booking management
 
-### Lunaro
+### AstroRadar
 
-A native iOS lunar tracking application built and shipped through the App Store release process.
+A cross-platform dark-sky planning app for astrophotographers, built with React Native and Expo.
 
-**Stack:** Swift, SwiftUI, Astronomy API
+**Stack:** React Native, Expo, TypeScript, RevenueCat
 
-Lunaro surfaces lunar information including:
+AstroRadar helps astrophotographers and stargazers plan their next session by surfacing:
 
-- Current moon phase
-- Illumination
-- Moonrise and moonset times
-- Lunar distance
-- Lunar cycle information
+- Real-time light pollution mapping using NASA satellite data (VIIRS / Black Marble)
+- Bortle class ratings for any location
+- Dark-sky site search, comparison, and saved favorites
+- Moon phase and sky condition alerts
 
-The project was built as an end-to-end exercise in taking a native mobile application from concept through implementation, testing, release preparation, and App Store publication.
+The project combines an offline-capable mapping pipeline with a native mobile app, shipped to the iOS App Store with Android currently in closed testing, and uses RevenueCat to manage its Pro subscription tier.
 
 ## Portfolio Stack
 

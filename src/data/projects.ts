@@ -202,39 +202,55 @@ export const projects: Project[] = [
   },
 
   {
-    title: "Lunaro",
-    slug: "lunaro",
-    category: "Native iOS App",
+    title: "AstroRadar",
+    slug: "astroradar",
+    category: "Cross-Platform Mobile App",
     year: "2026",
 
     shortDescription:
-      "A native iOS lunar tracking app built with SwiftUI and shipped to the App Store.",
+      "A dark-sky planning app for astrophotographers that maps real-time light pollution with NASA satellite data and Bortle class ratings.",
 
     description:
-      "Lunaro is a native iOS application that surfaces current lunar conditions, moonrise and moonset times, phase information, illumination, distance, and lunar-cycle data using astronomy data APIs.",
+      "AstroRadar helps astrophotographers and stargazers plan nights under dark skies. It renders NASA satellite light pollution data (VIIRS / Black Marble) as an interactive offline map, scores locations by Bortle class, and lets users search, compare, and save dark-sky sites before they ever leave home.",
 
     technologies: [
-      "Swift",
-      "SwiftUI",
-      "Astronomy API",
+      "React Native",
+      "Expo",
+      "TypeScript",
+      "RevenueCat",
     ],
 
     media: [
       {
         type: "image",
-        src: "/images/projects/lunaro/lunar-dashboard.png",
-        alt: "Lunaro iOS application showing moon phase, lunar timing, illumination, distance, and cycle information",
-        label: "Lunar conditions and cycle data",
+        src: "/images/projects/astroradar/hero.png",
+        alt: "AstroRadar light pollution map showing dark-sky and city-light overlays",
+        label: "Light pollution mapping",
         fit: "contain",
       },
     ],
 
     featured: true,
 
+    metrics: [
+      {
+        value: "NASA data",
+        label: "light pollution mapping",
+      },
+      {
+        value: "Bortle class",
+        label: "dark-sky ratings",
+      },
+    ],
+
     links: [
       {
         label: "App Store",
-        href: "https://apps.apple.com/us/app/lunaro/id6744329460",
+        href: "https://apps.apple.com/us/app/astroradar/id6818370128",
+      },
+      {
+        label: "Website",
+        href: "https://www.astroradar.app/",
       },
     ],
 
@@ -242,19 +258,25 @@ export const projects: Project[] = [
       {
         title: "Overview",
         content: [
-          "Lunaro began as a focused challenge: design, build, and successfully ship a complete native iOS application through the App Store release process.",
+          "AstroRadar is a cross-platform planning app built to take the guesswork out of finding a clear, dark sky to shoot under.",
         ],
       },
       {
-        title: "Native iOS",
+        title: "Light Pollution Mapping",
         content: [
-          "The interface was built natively with Swift and SwiftUI, presenting lunar data in a compact mobile experience designed around the current moon phase and observing conditions.",
+          "An offline-capable map renders NASA Black Marble light pollution data as a tiled overlay, served from Cloudflare R2, so users can scout dark-sky locations without a live connection.",
+        ],
+      },
+      {
+        title: "Planning Tools",
+        content: [
+          "Locations are scored by Bortle class and can be searched, compared, and saved as favorites, with moon phase and sky condition alerts helping users time a session before they travel.",
         ],
       },
       {
         title: "Shipping",
         content: [
-          "The project provided end-to-end experience taking a mobile application from concept through implementation, testing, release preparation, and publication on the App Store.",
+          "AstroRadar launched on the iOS App Store, with Android currently in closed testing, and uses RevenueCat to manage its Pro subscription tier.",
         ],
       },
     ],
